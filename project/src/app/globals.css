@@ -1,0 +1,280 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+/* TypePro Theme Engine */
+:root,
+[data-theme='midnight'] {
+  --background: #0f172a;
+  --foreground: #f8fafc;
+  --card: #1e293b;
+  --card-foreground: #f8fafc;
+  --popover: #1e293b;
+  --popover-foreground: #f8fafc;
+  --primary: #38bdf8;
+  --primary-foreground: #0f172a;
+  --secondary: #1e293b;
+  --secondary-foreground: #f8fafc;
+  --muted: #334155;
+  --muted-foreground: #94a3b8;
+  --accent: #38bdf8;
+  --accent-foreground: #0f172a;
+  --destructive: #ef4444;
+  --destructive-foreground: #f8fafc;
+  --border: #334155;
+  --input: #334155;
+  --ring: #38bdf8;
+  --radius: 0.75rem; /* Preserving user's radius */
+  --bg-primary: var(--tp-bg);
+  --text-primary: var(--tp-text);
+  --accent-primary: var(--tp-accent);
+  --glass-bg: rgba(30, 41, 59, 0.4); 
+  --glass-border: rgba(255, 255, 255, 0.1);
+  
+  /* Shadcn/ui specific tokens (added, preserving existing values) */
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0); /* Shadcn default, can be overridden by user themes */
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  
+  /* TypePro specific tokens */
+  --tp-bg: #0f172a;
+  --tp-text: #f8fafc;
+  --tp-accent: #38bdf8;
+  --tp-card: #1e293b;
+  --tp-card-hover: #293548;
+  --tp-muted: #94a3b8;
+  --tp-border: #334155;
+  --tp-success: #22c55e;
+  --tp-keyword: #c084fc;
+  --tp-string: #fbbf24;
+  --tp-number: #38bdf8;
+  --tp-function: #34d399;
+}
+
+/* Shadcn/ui default dark theme, added below user's explicit themes */
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+[data-theme='snow'] {
+  --background: #ffffff;
+  --foreground: #1e293b;
+  --card: #f1f5f9;
+  --card-foreground: #1e293b;
+  --popover: #ffffff;
+  --popover-foreground: #1e293b;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #e2e8f0;
+  --secondary-foreground: #1e293b;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #2563eb;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #2563eb;
+  
+  /* TypePro specific tokens */
+  --tp-bg: #ffffff;
+  --tp-text: #1e293b;
+  --tp-accent: #2563eb;
+  --tp-card: #f1f5f9;
+  --tp-card-hover: #e2e8f0;
+  --tp-muted: #64748b;
+  --tp-border: #e2e8f0;
+  --tp-success: #16a34a;
+  --tp-keyword: #7c3aed;
+  --tp-string: #d97706;
+  --tp-number: #2563eb;
+  --tp-function: #059669;
+}
+
+[data-theme='cyber'] {
+  --background: #050505;
+  --foreground: #00ff85;
+  --card: #0a0a0a;
+  --card-foreground: #00ff85;
+  --popover: #0a0a0a;
+  --popover-foreground: #00ff85;
+  --primary: #00ff85;
+  --primary-foreground: #050505;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #00ff85;
+  --muted: #1a1a1a;
+  --muted-foreground: #4ade80;
+  --accent: #ff0099;
+  --accent-foreground: #050505;
+  --destructive: #ff0055;
+  --destructive-foreground: #050505;
+  --border: #1a1a1a;
+  --input: #1a1a1a;
+  --ring: #00ff85;
+  
+  /* TypePro specific tokens */
+  --tp-bg: #050505;
+  --tp-text: #00ff85;
+  --tp-accent: #00ff85;
+  --tp-card: #0a0a0a;
+  --tp-card-hover: #151515;
+  --tp-muted: #4ade80;
+  --tp-border: #1a1a1a;
+  --tp-success: #00ff85;
+  --tp-keyword: #ff0099;
+  --tp-string: #ffff00;
+  --tp-number: #00ffff;
+  --tp-function: #00ff85;
+}
+
+:root {
+  --font-sans: 'JetBrains Mono', 'Geist Mono', monospace;
+  --font-mono: 'JetBrains Mono', 'Geist Mono', monospace;
+}
+
+@layer utilities {
+  :root {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+    --radius-sm: calc(var(--radius) - 4px);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) + 4px);
+    
+    /* Shadcn/ui chart and sidebar tokens (added) */
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+    --color-sidebar: var(--sidebar);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+
+    /* TypePro color tokens */
+    --color-tp-bg: var(--tp-bg);
+    --color-tp-text: var(--tp-text);
+    --color-tp-accent: var(--tp-accent);
+    --color-tp-card: var(--tp-card);
+    --color-tp-card-hover: var(--tp-card-hover);
+    --color-tp-muted: var(--tp-muted);
+    --color-tp-border: var(--tp-border);
+    --color-tp-success: var(--tp-success);
+    --color-tp-keyword: var(--tp-keyword);
+    --color-tp-string: var(--tp-string);
+    --color-tp-number: var(--tp-number);
+    --color-tp-function: var(--tp-function);
+  }
+}
+
+@layer base {
+  * {
+    /* Use !important to stop the old styles from winning */
+    border-color: var(--border) !important;
+  }
+  body {
+    /* Image 1 uses a specific dark blue, not solid black */
+    background-color: var(--background) !important; 
+    color: var(--foreground) !important;
+    min-height: 100vh;
+    margin: 0;
+  }
+}
+
+/* TypePro Global Transitions - 0.6s smooth fade */
+*,
+*::before,
+*::after {
+  transition: background-color 0.6s ease, 
+              color 0.6s ease, 
+              border-color 0.6s ease,
+              box-shadow 0.6s ease,
+              opacity 0.6s ease,
+              transform 0.3s ease;
+}
+
+/* Exclude transitions on inputs for better UX */
+input, textarea, select {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Typing cursor animation */
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.typing-cursor {
+  animation: blink 1s infinite;
+}
+
+/* Code syntax highlighting classes */
+.syntax-keyword { color: var(--tp-keyword); }
+.syntax-string { color: var(--tp-string); }
+.syntax-number { color: var(--tp-number); }
+.syntax-function { color: var(--tp-function); }
+.syntax-comment { color: var(--tp-muted); font-style: italic; }
+.syntax-operator { color: var(--tp-text); opacity: 0.7; }
